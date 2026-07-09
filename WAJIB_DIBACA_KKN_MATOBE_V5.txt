@@ -1,0 +1,20 @@
+PERUBAHAN V5 - KKN MATOBE UNP 2026
+
+1. Header paling atas memakai Logo Kabupaten Kepulauan Mentawai, bukan logo KKN.
+2. Teks brand/header menjadi KKN MATOBE UNP 2026.
+3. Logo KKN Matobe UNP 2026 hanya ada di bagian bawah/footer/about.
+4. Header halaman Dashboard Admin dibuat transparan supaya background pantai terlihat.
+5. Warna aksen hijau tetap dipaksa menjadi biru #034AA6.
+6. Background memakai gambar pantai yang dikirim.
+7. Footer bawah menjadi @2026 KKN MATOBE UNP. Built with Sahrul Amin.
+
+Jalankan setelah extract:
+php artisan optimize:clear
+php artisan view:clear
+php artisan cache:clear
+php artisan config:clear
+php artisan route:clear
+php artisan serve
+
+Cek patch:
+http://127.0.0.1:8000/kkn-patch-check

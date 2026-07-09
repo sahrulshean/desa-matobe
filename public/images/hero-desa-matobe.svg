@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8d8e3"/>
+      <stop offset="1" stop-color="#edf1e2"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" x2="1">
+      <stop offset="0" stop-color="#2c2620"/>
+      <stop offset="1" stop-color="#161616"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect y="565" width="1600" height="335" fill="#b9c8b0"/>
+  <path d="M0 540 C220 465 380 575 570 520 C790 455 990 575 1200 520 C1390 470 1490 490 1600 455 L1600 900 L0 900 Z" fill="#526f4f" opacity=".85"/>
+  <path d="M0 610 C240 570 420 665 620 605 C880 530 1040 660 1280 600 C1450 558 1540 560 1600 545 L1600 900 L0 900 Z" fill="#375c3d" opacity=".92"/>
+  <g opacity=".96" filter="url(#soft)">
+    <rect x="505" y="338" width="590" height="300" fill="#c56770"/>
+    <rect x="457" y="282" width="686" height="70" fill="#ab8936"/>
+    <polygon points="800,135 425,282 1175,282" fill="url(#roof)"/>
+    <polygon points="800,135 723,282 877,282" fill="#bcac82"/>
+    <rect x="706" y="236" width="188" height="72" fill="#b7b7ad"/>
+    <text x="800" y="282" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#174c3e">KANTOR DESA</text>
+    <rect x="715" y="390" width="170" height="248" fill="#2c6c88"/>
+    <rect x="735" y="412" width="128" height="226" fill="#174f3c"/>
+    <rect x="540" y="380" width="120" height="165" fill="#80c4d4" opacity=".85"/>
+    <rect x="942" y="380" width="120" height="165" fill="#80c4d4" opacity=".85"/>
+    <rect x="520" y="562" width="560" height="24" fill="#92958f"/>
+    <rect x="438" y="586" width="724" height="26" fill="#9da09a"/>
+  </g>
+  <g opacity=".92">
+    <rect x="0" y="665" width="1600" height="235" fill="#5a635c"/>
+    <rect x="0" y="745" width="1600" height="155" fill="#334f3b"/>
+    <path d="M195 665 C160 614 167 550 210 511 C255 555 268 619 230 665 Z" fill="#315934"/>
+    <rect x="204" y="660" width="18" height="98" fill="#4f351f"/>
+    <path d="M1340 660 C1303 612 1310 552 1354 515 C1398 557 1412 618 1375 660 Z" fill="#315934"/>
+    <rect x="1351" y="655" width="18" height="100" fill="#4f351f"/>
+  </g>
+</svg>

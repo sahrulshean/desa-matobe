@@ -1,0 +1,412 @@
+/* =========================================================
+   KKN MATOBE 2026 FINAL FORCE OVERRIDE
+   Semua hijau dipaksa menjadi #034AA6 dan background pantai.
+   ========================================================= */
+:root {
+    --green: #034AA6 !important;
+    --green-dark: #023675 !important;
+    --mint: #034AA6 !important;
+    --primary: #034AA6 !important;
+    --primary-dark: #023675 !important;
+    --primary-soft: #eef5ff !important;
+}
+.site-header,
+.navbar,
+.nav-menu.show,
+.mobile-menu,
+.btn-primary,
+.btn-green,
+.staff-info,
+.bar-fill,
+.data-table th,
+.floating-pengaduan,
+.mobile-toggle {
+    background: #034AA6 !important;
+}
+.site-header.home-transparent,
+.navbar.scrolled {
+    background: rgba(3, 74, 166, .74) !important;
+}
+.site-header.home-transparent.scrolled {
+    background: rgba(3, 74, 166, .98) !important;
+}
+.home-hero,
+.hero,
+.hero-section {
+    background: #023675 !important;
+}
+.home-hero::before,
+.hero::before,
+.hero-section::before {
+    background: linear-gradient(rgba(2, 15, 40, .47), rgba(2, 15, 40, .58)), url('../images/bg-matobe-beach.jpg') center/cover no-repeat !important;
+}
+.btn-light,
+.quick-card i,
+.explore-card i,
+.read-link,
+.breadcrumb a,
+.section-title,
+.apb-box strong,
+.stat-box strong,
+.pill-card strong,
+.nav-link:hover,
+.nav-toggle:hover,
+a:hover {
+    color: #034AA6 !important;
+}
+.dropdown a:hover,
+.quick-card:hover {
+    background: #eef5ff !important;
+    color: #034AA6 !important;
+}
+.site-footer.kkn-footer,
+.kkn-footer {
+    background: linear-gradient(135deg, rgba(1, 10, 31, .96), rgba(3, 35, 80, .92)), url('../images/bg-matobe-beach.jpg') center/cover no-repeat !important;
+    color: #fff !important;
+    margin-top: 64px !important;
+    padding: 58px 0 24px !important;
+}
+.kkn-footer .container { max-width: 1180px !important; }
+.kkn-footer-grid {
+    display: grid !important;
+    grid-template-columns: 1.35fr .95fr .95fr 1.15fr !important;
+    gap: 42px !important;
+    align-items: start !important;
+}
+.kkn-footer-logo {
+    width: 132px !important;
+    height: auto !important;
+    margin: 0 0 16px 0 !important;
+    object-fit: contain !important;
+}
+.kkn-footer h3,
+.kkn-footer h4 {
+    color: #fff !important;
+    margin: 0 0 16px !important;
+    font-weight: 800 !important;
+}
+.kkn-footer h3 { font-size: 30px !important; line-height: 1.15 !important; }
+.kkn-footer h4 { font-size: 18px !important; }
+.kkn-footer p,
+.kkn-footer a,
+.kkn-footer li {
+    color: rgba(255, 255, 255, .86) !important;
+    font-size: 14px !important;
+    line-height: 1.75 !important;
+    text-decoration: none !important;
+}
+.kkn-footer a:hover { color: #ffffff !important; }
+.kkn-footer-list {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+.kkn-footer-list li { margin: 0 0 11px !important; }
+.kkn-footer-list i,
+.kkn-contact-item i,
+.kkn-footer-bottom b {
+    color: #034AA6 !important;
+}
+.kkn-footer-list i {
+    width: 24px !important;
+    margin-right: 8px !important;
+}
+.kkn-mentawai-card {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+    margin-top: 22px !important;
+    padding-top: 18px !important;
+    border-top: 1px solid rgba(255,255,255,.14) !important;
+}
+.kkn-mentawai-card img {
+    width: 70px !important;
+    height: auto !important;
+    flex: none !important;
+}
+.kkn-mentawai-card strong { color: #fff !important; display:block !important; margin-bottom: 4px !important; }
+.kkn-contact-item {
+    display: flex !important;
+    gap: 14px !important;
+    align-items: flex-start !important;
+    margin-bottom: 17px !important;
+}
+.kkn-contact-item i {
+    width: 42px !important;
+    height: 42px !important;
+    border-radius: 12px !important;
+    background: rgba(3, 74, 166, .22) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: none !important;
+    font-size: 18px !important;
+}
+.kkn-footer-bottom {
+    text-align: center !important;
+    margin-top: 38px !important;
+    padding-top: 20px !important;
+    border-top: 1px solid rgba(255,255,255,.17) !important;
+    color: rgba(255,255,255,.88) !important;
+}
+@media (max-width: 991px) {
+    .kkn-footer-grid { grid-template-columns: 1fr 1fr !important; gap: 28px !important; }
+}
+@media (max-width: 640px) {
+    .kkn-footer-grid { grid-template-columns: 1fr !important; }
+    .kkn-footer h3 { font-size: 25px !important; }
+}
+
+
+/* =========================================================
+   V5: KKN MATOBE UNP 2026 + HEADER DASHBOARD TRANSPARAN
+   ========================================================= */
+:root {
+    --green: #034AA6 !important;
+    --green-dark: #023675 !important;
+    --mint: #034AA6 !important;
+    --primary: #034AA6 !important;
+    --primary-dark: #023675 !important;
+    --primary-soft: #eef5ff !important;
+}
+
+.site-header .brand-logo,
+.navbar .brand-logo {
+    background: rgba(255,255,255,.95) !important;
+    border-radius: 14px !important;
+    width: 54px !important;
+    height: 54px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    box-shadow: 0 8px 22px rgba(0,0,0,.15) !important;
+}
+.site-header .brand-logo img,
+.navbar .brand-logo img {
+    width: 46px !important;
+    height: 46px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+.site-header .brand-text strong,
+.navbar .brand-text strong {
+    letter-spacing: .3px !important;
+}
+
+/* Header dashboard transparan agar background pantai terlihat */
+body.admin-dashboard-page {
+    background: linear-gradient(rgba(2, 15, 40, .70), rgba(2, 15, 40, .78)), url('../images/bg-matobe-beach.jpg') center/cover fixed no-repeat !important;
+    min-height: 100vh !important;
+}
+body.admin-dashboard-page main {
+    padding-top: 92px !important;
+}
+body.admin-dashboard-page .section {
+    background: transparent !important;
+}
+.site-header.dashboard-transparent,
+body.admin-dashboard-page .site-header,
+body.admin-dashboard-page .navbar {
+    background: rgba(2, 15, 40, .18) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    box-shadow: none !important;
+    border-bottom: 1px solid rgba(255,255,255,.16) !important;
+}
+.site-header.dashboard-transparent.scrolled,
+body.admin-dashboard-page .site-header.scrolled,
+body.admin-dashboard-page .navbar.scrolled {
+    background: rgba(3, 74, 166, .72) !important;
+    box-shadow: 0 14px 34px rgba(0,0,0,.18) !important;
+}
+body.admin-dashboard-page .section-title,
+body.admin-dashboard-page .section-subtitle,
+body.admin-dashboard-page .dashboard-heading {
+    color: #fff !important;
+    text-shadow: 0 2px 12px rgba(0,0,0,.28) !important;
+}
+body.admin-dashboard-page .dashboard-hero,
+body.admin-dashboard-page .dashboard-card,
+body.admin-dashboard-page .finance-card,
+body.admin-dashboard-page .quick-admin-card {
+    background: rgba(255,255,255,.92) !important;
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+}
+
+/* Logo KKN hanya ditampilkan di area footer/about, bukan header */
+.kkn-logo-card {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+    margin-top: 22px !important;
+    padding-top: 18px !important;
+    border-top: 1px solid rgba(255,255,255,.14) !important;
+}
+.kkn-logo-card img.kkn-footer-logo {
+    width: 86px !important;
+    max-width: 86px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    flex: none !important;
+    margin: 0 !important;
+}
+.kkn-logo-card strong,
+.kkn-mentawai-card strong {
+    color: #fff !important;
+    display: block !important;
+    margin-bottom: 4px !important;
+}
+.kkn-footer h3 {
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+}
+.kkn-footer-bottom b,
+.kkn-footer-list i,
+.kkn-contact-item i {
+    color: #034AA6 !important;
+}
+
+/* ===== V6 KKN MATOBE UNP FIXES ===== */
+.site-header .brand-logo,
+.navbar .brand-logo {
+    background: transparent !important;
+    border-radius: 0 !important;
+    width: 62px !important;
+    height: 62px !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+}
+.site-header .brand-logo img,
+.navbar .brand-logo img {
+    width: 62px !important;
+    height: 62px !important;
+    object-fit: contain !important;
+    display: block !important;
+    filter: drop-shadow(0 2px 8px rgba(0,0,0,.18));
+}
+
+/* Header dashboard sangat transparan, lalu biru saat discroll */
+.site-header.dashboard-transparent,
+body.admin-dashboard-page .site-header,
+body.admin-dashboard-page .navbar {
+    background: rgba(2, 15, 40, .03) !important;
+    backdrop-filter: blur(2px) !important;
+    -webkit-backdrop-filter: blur(2px) !important;
+    box-shadow: none !important;
+    border-bottom: 1px solid rgba(255,255,255,.08) !important;
+}
+.site-header.dashboard-transparent.scrolled,
+body.admin-dashboard-page .site-header.scrolled,
+body.admin-dashboard-page .navbar.scrolled {
+    background: rgba(3, 74, 166, .94) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    box-shadow: 0 14px 34px rgba(0,0,0,.18) !important;
+}
+
+/* Dropdown/touch lebih stabil dan mudah ditekan */
+.nav-toggle,
+.mobile-toggle {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+.nav-toggle {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    min-height: 44px !important;
+    padding: 0 10px !important;
+}
+.nav-toggle i,
+.mobile-toggle i {
+    pointer-events: none;
+}
+@media (max-width: 991px) {
+    .nav-item {
+        width: 100%;
+    }
+    .nav-item.has-dropdown > .nav-toggle,
+    .nav-link,
+    .logout-btn {
+        width: 100% !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        min-height: 48px !important;
+        padding: 14px 4px !important;
+    }
+    .nav-item.has-dropdown > .nav-toggle i {
+        font-size: 13px !important;
+    }
+    .dropdown {
+        margin-top: 4px !important;
+    }
+    .dropdown a {
+        padding: 12px 14px !important;
+        min-height: 42px !important;
+        display: flex !important;
+        align-items: center !important;
+    }
+}
+
+
+/* ===== V7 FOOTER & HEADER TEXT FIX ===== */
+/* Header sudah menggunakan logo Kabupaten Mentawai, teks brand diganti via Blade */
+
+.kkn-footer-list i,
+.kkn-contact-item i {
+    color: #ffffff !important;
+}
+
+/* Ikon kontak tetap berbentuk tombol, tetapi icon-nya putih seperti referensi */
+.kkn-contact-item i {
+    background: rgba(255,255,255,.12) !important;
+    border: 1px solid rgba(255,255,255,.18) !important;
+}
+
+/* Rapikan area label logo KKN pada footer */
+.kkn-logo-card strong {
+    color: #ffffff !important;
+    font-weight: 900 !important;
+    letter-spacing: .1px !important;
+}
+.kkn-logo-card p {
+    margin: 0 !important;
+}
+
+/* Footer bawah lebih rapi dan sejajar */
+.kkn-footer-bottom {
+    width: 100% !important;
+    margin-top: 34px !important;
+    padding: 20px 0 2px !important;
+    border-top: 1px solid rgba(255,255,255,.22) !important;
+    color: rgba(255,255,255,.94) !important;
+    text-align: center !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+}
+.kkn-footer-bottom span,
+.kkn-footer-bottom b {
+    color: #ffffff !important;
+}
+.kkn-footer-bottom b {
+    font-weight: 900 !important;
+}
+
+/* Agar footer tetap proporsional di layar kecil */
+@media (max-width: 991px) {
+    .kkn-footer-bottom {
+        margin-top: 28px !important;
+        padding-top: 18px !important;
+    }
+}
+

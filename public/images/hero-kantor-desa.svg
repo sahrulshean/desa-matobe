@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs><linearGradient id="s" x1="0" x2="1"><stop stop-color="#7db8c7"/><stop offset="1" stop-color="#cce3e4"/></linearGradient></defs>
+  <rect width="1600" height="900" fill="url(#s)"/>
+  <rect y="630" width="1600" height="270" fill="#9bc3a5"/>
+  <path d="M0 615 C230 560 350 690 540 610 S900 560 1070 625 1390 690 1600 610V900H0Z" fill="#6ea46f" opacity=".55"/>
+  <rect x="455" y="310" width="690" height="340" fill="#e8b64b"/>
+  <rect x="500" y="350" width="600" height="300" fill="#f7a4ac"/>
+  <rect x="620" y="430" width="130" height="220" fill="#65acd3"/><rect x="850" y="430" width="130" height="220" fill="#65acd3"/>
+  <rect x="750" y="465" width="100" height="185" fill="#2c7a62"/>
+  <path d="M420 310h760L800 130 420 310Z" fill="#3b3b3b"/><path d="M690 310h220L800 130 690 310Z" fill="#efe2bc"/>
+  <rect x="710" y="250" width="180" height="60" fill="#f3f3f3"/><text x="800" y="286" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#2c7a62">KANTOR DESA</text>
+  <rect x="435" y="650" width="730" height="22" fill="#d2d2d2"/><path d="M0 780h1600" stroke="#e7e7e7" stroke-width="80" opacity=".7"/>
+  <circle cx="210" cy="610" r="55" fill="#6aa965"/><rect x="202" y="610" width="16" height="160" fill="#7b5a35"/><path d="M210 545 C145 610 130 670 190 655 150 705 245 700 230 655 295 675 280 595 210 545Z" fill="#6aa965"/>
+  <circle cx="1320" cy="600" r="60" fill="#6aa965"/><rect x="1312" y="600" width="16" height="170" fill="#7b5a35"/><path d="M1320 540 C1260 600 1240 670 1302 652 1260 705 1365 700 1342 654 1405 670 1390 590 1320 540Z" fill="#6aa965"/>
+</svg>

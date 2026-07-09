@@ -1,0 +1,20 @@
+KKN MATOBE UNP 2026 PATCH V7
+
+Perubahan:
+1. Header brand: "KKN MATOBE UNP 2026" diganti menjadi "DESA MATOBE".
+2. Subtitle header: "Kabupaten Kepulauan Mentawai" diganti menjadi "Kecamatan Sipora Selatan, Kepulauan Mentawai".
+3. Label pada footer bagian logo diganti dari "Logo KKN MATOBE UNP 2026" menjadi "KKN MATOBE UNP 2026".
+4. Icon pada Navigation, Resources, dan Contact Us dibuat putih seperti contoh.
+5. Bagian copyright/footer paling bawah dirapikan.
+6. Cache view Laravel lama sudah dikosongkan dari ZIP.
+
+Setelah extract/timpa, jalankan:
+php artisan optimize:clear
+php artisan view:clear
+php artisan cache:clear
+php artisan config:clear
+php artisan route:clear
+php artisan serve
+
+Cek:
+http://127.0.0.1:8000/kkn-patch-check

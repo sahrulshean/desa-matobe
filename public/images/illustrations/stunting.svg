@@ -1,0 +1,14 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" rx="32" fill="#EFFAF6"/>
+<circle cx="165" cy="119" r="48" fill="#BFEBDD"/>
+<circle cx="644" cy="118" r="30" fill="#FFD6DE"/>
+<rect x="118" y="371" width="564" height="114" rx="24" fill="#D9F0E8"/>
+<circle cx="304" cy="258" r="84" fill="#FFD59A"/>
+<circle cx="500" cy="226" r="72" fill="#BEEBDD"/>
+<path d="M260 283C275 250 327 250 345 283" stroke="#2C7F65" stroke-width="16" stroke-linecap="round"/>
+<circle cx="283" cy="240" r="10" fill="#2C7F65"/><circle cx="326" cy="240" r="10" fill="#2C7F65"/>
+<path d="M468 246C481 223 518 223 531 246" stroke="#2C7F65" stroke-width="16" stroke-linecap="round"/>
+<circle cx="482" cy="214" r="9" fill="#2C7F65"/><circle cx="518" cy="214" r="9" fill="#2C7F65"/>
+<rect x="557" y="177" width="116" height="114" rx="18" fill="white" stroke="#D7E8E0" stroke-width="6"/>
+<path d="M591 228L612 248L640 213" stroke="#73C7B7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,15 @@
+KKN MATOBE UNP 2026 PATCH V6
+
+Perubahan:
+1. Logo header memakai logo Kabupaten Kepulauan Mentawai tanpa background putih/card.
+2. Header dashboard dibuat sangat transparan, lalu berubah biru ketika halaman discroll.
+3. Dropdown Profil Desa dihapus item Sejarah Desa dan Visi Misi.
+4. Tombol panah/dropdown diperbesar area sentuhnya agar lebih mudah ditekan di HP.
+
+Setelah extract, jalankan:
+php artisan optimize:clear
+php artisan view:clear
+php artisan cache:clear
+php artisan config:clear
+php artisan route:clear
+php artisan serve

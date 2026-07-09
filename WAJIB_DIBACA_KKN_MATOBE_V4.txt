@@ -1,0 +1,32 @@
+KKN MATOBE V4 BENAR - CARA PAKAI
+
+1. Extract ZIP ini.
+2. Buka folder yang ADA file artisan-nya:
+   desa-matobe
+3. Jalankan:
+   composer install
+   php artisan optimize:clear
+   php artisan view:clear
+   php artisan cache:clear
+   php artisan config:clear
+   php artisan route:clear
+   php artisan serve
+4. Buka: http://127.0.0.1:8000/kkn-patch-check
+   Kalau muncul tulisan 'KKN MATOBE PATCH V4 AKTIF', berarti folder yang benar sudah jalan.
+5. Buka homepage, lalu tekan CTRL + F5.
+
+FILE YANG DIUBAH:
+- resources/views/layouts/app.blade.php
+- resources/views/layouts/app-lama.blade.php
+- public/css/matobe-digitaldesa.css
+- resources/css/matobe-digitaldesa.css
+- public/css/kkn-matobe-force.css
+- public/images/logo-kkn-matobe-2026.png
+- public/images/logo-kepulauan-mentawai.png
+- public/images/bg-matobe-beach.jpg
+
+CARA CEK DI TERMINAL WINDOWS:
+findstr /n "KKN MATOBE" resources\views\layouts\app.blade.php
+findstr /n "bg-matobe-beach" public\css\matobe-digitaldesa.css
+
+Kalau dua perintah itu tidak menemukan apa-apa, berarti kamu sedang membuka folder yang salah.

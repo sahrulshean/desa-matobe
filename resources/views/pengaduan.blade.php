@@ -1,0 +1,6 @@
+@extends('layouts.app')
+@section('title','Pengaduan - Desa Matobe')
+@section('content')
+@include('partials.page-head',['title'=>'Form Pengaduan','subtitle'=>'Sampaikan laporan, kritik, saran, atau permintaan layanan kepada Pemerintah Desa Matobe.'])
+<section class="section-sm"><div class="container"><form class="form-card" method="POST" action="{{ route('pengaduan.store') }}">@csrf @if(session('success'))<div class="note">{{ session('success') }}</div>@endif<div class="form-row"><label>Nama *</label><input class="input" name="nama" required></div><div class="form-row"><label>Email</label><input class="input" type="email" name="email"></div><div class="form-row"><label>Nomor Telepon/WA</label><input class="input" name="nomor_hp"></div><div class="form-row"><label>Judul Pengaduan *</label><input class="input" name="judul" required></div><div class="form-row"><label>Isi Pengaduan *</label><textarea name="isi" rows="6" required></textarea></div><button class="btn btn-green" type="submit">Kirim Pengaduan</button></form></div></section>
+@endsection
